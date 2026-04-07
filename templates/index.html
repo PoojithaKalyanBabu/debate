@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Debate Sparring Partner</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎤 Debate Sparring Partner</h1>
+
+    <!-- TOPIC INPUT -->
+    <input
+        type="text"
+        id="topic"
+        placeholder="Enter debate topic (e.g., AI should be regulated)"
+    />
+
+    <!-- TEXT ARGUMENT INPUT -->
+    <textarea
+        id="text-argument"
+        placeholder="Type your argument (optional)..."
+    ></textarea>
+
+    <button onclick="submitText()">📝 Submit Text Argument</button>
+
+    <div class="divider">OR</div>
+
+    <!-- VOICE INPUT -->
+    <button onclick="startListening()">🎙 Speak Argument</button>
+
+    <h3>Recognized Speech</h3>
+    <div id="user-text">Waiting for input...</div>
+
+    <button onclick="getReview()">🏁 End Debate & Get Review</button>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
